@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Dev Kumar - C++ Linux Software Engineer portfolio for modern C++, Linux systems programming, pthreads, IPC, sockets, low-latency services, debugging, profiling, and resilient backends."
+    />
+    <title>Dev Kumar | C++ Linux Software Engineer</title>
+    <link rel="preload" href="./assets/cpp-linux-hero.png" as="image" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="system-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span>Dev Kumar</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#systems">Systems</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img src="./assets/cpp-linux-hero.png" alt="" />
+          <div class="scan-layer"></div>
+        </div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow">C++ Linux Software Engineer</p>
+          <h1>Fast, debuggable systems built close to the metal.</h1>
+          <p class="hero-copy">
+            I build modern C++ and Linux backend components where latency, memory ownership,
+            concurrency, observability, and failure behavior are engineered deliberately from the first design pass.
+          </p>
+
+          <div class="dynamic-line" aria-live="polite">
+            <span class="line-label">Currently tuning</span>
+            <span id="dynamic-text"></span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button button-secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+
+        <div class="hero-metrics reveal" aria-label="Selected systems engineering impact">
+          <article>
+            <span class="metric-value" data-count="800">0</span>
+            <span class="metric-suffix">ms</span>
+            <span class="metric-label">p95 latency sustained</span>
+          </article>
+          <article>
+            <span class="metric-value" data-count="99.99">0</span>
+            <span class="metric-suffix">%</span>
+            <span class="metric-label">uptime across industrial domains</span>
+          </article>
+          <article>
+            <span class="metric-value" data-count="500">0</span>
+            <span class="metric-suffix">K+</span>
+            <span class="metric-label">monthly requests stabilized</span>
+          </article>
+          <article>
+            <span class="metric-value" data-count="40">0</span>
+            <span class="metric-suffix">%</span>
+            <span class="metric-label">failed requests reduced</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section systems-section reveal" id="systems">
+        <div class="section-heading">
+          <p class="eyebrow">Systems Approach</p>
+          <h2>The work is in the details: ownership, wait paths, hot loops, diagnostics, and graceful failure.</h2>
+        </div>
+
+        <div class="principle-grid">
+          <article class="principle-card">
+            <span class="card-index">01</span>
+            <h3>Own resources clearly</h3>
+            <p>RAII, smart pointers, move semantics, small interfaces, and invariants keep memory behavior boring even when traffic is not.</p>
+          </article>
+          <article class="principle-card">
+            <span class="card-index">02</span>
+            <h3>Respect the scheduler</h3>
+            <p>Threading, atomics, lock-free queues, condition variables, and epoll-style loops are used with contention and cancellation in view.</p>
+          </article>
+          <article class="principle-card">
+            <span class="card-index">03</span>
+            <h3>Measure before moving</h3>
+            <p>gdb, strace, valgrind, perf, sanitizers, flamegraphs, and benchmark harnesses guide optimizations instead of guesswork.</p>
+          </article>
+          <article class="principle-card">
+            <span class="card-index">04</span>
+            <h3>Design for bad days</h3>
+            <p>Timeouts, retries, circuit breakers, structured logs, metrics, and traces make services recoverable and understandable in production.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section diagram-section reveal" aria-labelledby="diagram-title">
+        <div class="section-heading">
+          <p class="eyebrow">Systems Diagram</p>
+          <h2 id="diagram-title">A Linux backend path from packets to workers to telemetry-backed release confidence.</h2>
+        </div>
+
+        <div class="diagram-shell">
+          <svg class="systems-diagram" viewBox="0 0 1160 600" role="img" aria-labelledby="svg-title svg-desc">
+            <title id="svg-title">C++ Linux backend architecture diagram</title>
+            <desc id="svg-desc">Network packets flow through sockets and epoll, into lock-free queues and C++ workers, through resilient service boundaries, telemetry, profiling, static analysis, and CI release gates.</desc>
+            <defs>
+              <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#38bdf8" />
+                <stop offset="42%" stop-color="#2dd4bf" />
+                <stop offset="72%" stop-color="#84cc16" />
+                <stop offset="100%" stop-color="#f97316" />
+              </linearGradient>
+              <filter id="softGlow">
+                <feGaussianBlur stdDeviation="4" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <g class="diagram-grid">
+              <path d="M56 82H1104M56 196H1104M56 310H1104M56 424H1104M56 538H1104" />
+              <path d="M158 46V556M332 46V556M506 46V556M680 46V556M854 46V556M1028 46V556" />
+            </g>
+
+            <g class="diagram-node node-ingest">
+              <rect x="56" y="210" width="190" height="148" rx="18" />
+              <text x="151" y="256">Ingress</text>
+              <text x="151" y="292">TCP / UDP</text>
+              <text x="151" y="326">Multicast</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="310" y="78" width="220" height="138" rx="18" />
+              <text x="420" y="122">Linux Event Loop</text>
+              <text x="420" y="158">epoll / sockets</text>
+              <text x="420" y="190">timeouts / signals</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="310" y="386" width="220" height="138" rx="18" />
+              <text x="420" y="430">IPC Boundary</text>
+              <text x="420" y="466">shared memory</text>
+              <text x="420" y="498">pipes / queues</text>
+            </g>
+
+            <g class="diagram-node node-core">
+              <rect x="604" y="190" width="262" height="178" rx="22" />
+              <text x="735" y="236">C++17 Worker Core</text>
+              <text x="735" y="274">RAII / move semantics</text>
+              <text x="735" y="312">lock-free queues</text>
+              <text x="735" y="348">cache-aware data</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="918" y="62" width="190" height="126" rx="18" />
+              <text x="1013" y="106">Reliability</text>
+              <text x="1013" y="142">retries</text>
+              <text x="1013" y="172">circuit breakers</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="918" y="230" width="190" height="126" rx="18" />
+              <text x="1013" y="274">Observability</text>
+              <text x="1013" y="310">traces / logs</text>
+              <text x="1013" y="340">Prometheus</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="918" y="398" width="190" height="126" rx="18" />
+              <text x="1013" y="442">Toolchain</text>
+              <text x="1013" y="478">CMake / GCC</text>
+              <text x="1013" y="508">sanitizers / CI</text>
+            </g>
+
+            <path class="flow-line" d="M246 284C284 284 274 147 310 147" />
+            <path class="flow-line" d="M246 284C284 284 274 455 310 455" />
+            <path class="flow-line" d="M530 147C590 147 560 279 604 279" />
+            <path class="flow-line" d="M530 455C590 455 560 279 604 279" />
+            <path class="flow-line" d="M866 279C904 279 884 125 918 125" />
+            <path class="flow-line" d="M866 279C900 279 884 293 918 293" />
+            <path class="flow-line" d="M866 279C904 279 884 461 918 461" />
+            <path class="flow-line feedback" d="M1013 398C1013 292 790 92 735 190" />
+
+            <circle class="pulse-dot dot-a" cx="310" cy="147" r="8" />
+            <circle class="pulse-dot dot-b" cx="604" cy="279" r="8" />
+            <circle class="pulse-dot dot-c" cx="918" cy="461" r="8" />
+          </svg>
+        </div>
+      </section>
+
+      <section class="section skills-section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Core Toolkit</p>
+          <h2>Hands-on across C++ systems, Linux internals, low-latency services, debugging, profiling, builds, and observability.</h2>
+        </div>
+        <div class="skill-cloud" aria-label="Key skills">
+          <span>C++11/14/17</span>
+          <span>C</span>
+          <span>Python</span>
+          <span>Bash</span>
+          <span>Linux</span>
+          <span>pthreads</span>
+          <span>IPC</span>
+          <span>shared memory</span>
+          <span>message queues</span>
+          <span>pipes</span>
+          <span>TCP / UDP</span>
+          <span>multicast sockets</span>
+          <span>signals</span>
+          <span>epoll</span>
+          <span>kernel modules</span>
+          <span>device drivers</span>
+          <span>atomics</span>
+          <span>lock-free queues</span>
+          <span>RAII</span>
+          <span>smart pointers</span>
+          <span>move semantics</span>
+          <span>STL</span>
+          <span>Boost</span>
+          <span>cache-aware design</span>
+          <span>gdb</span>
+          <span>strace</span>
+          <span>valgrind</span>
+          <span>perf</span>
+          <span>AddressSanitizer</span>
+          <span>ThreadSanitizer</span>
+          <span>CMake</span>
+          <span>Make</span>
+          <span>GCC</span>
+          <span>Clang</span>
+          <span>clang-tidy</span>
+          <span>cppcheck</span>
+          <span>Docker</span>
+          <span>Kubernetes</span>
+          <span>Kafka</span>
+          <span>gRPC</span>
+          <span>OpenTelemetry</span>
+          <span>Prometheus</span>
+          <span>Grafana</span>
+        </div>
+      </section>
+
+      <section class="section experience-section reveal" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Production C++/Linux backend work across AI services, high-traffic APIs, industrial systems, and edge integrations.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">Mar 2025 - Present</div>
+            <div class="timeline-body">
+              <h3>Software Engineer (C++ / Backend Systems)</h3>
+              <p class="company">Sprouts AI | Chicago, IL</p>
+              <ul>
+                <li>Engineered performance-critical C++17 backend modules and Python service layers on Linux for an AI-powered platform, applying multi-threading (pthreads), lock-free queues, and RAII-based ownership - sustaining sub-800ms p95 latency and 99.9% uptime across 1K+ daily request workflows.</li>
+                <li>Implemented resilient service patterns - configurable timeouts, retries with exponential backoff, and circuit breakers - alongside structured logging and OpenTelemetry/Prometheus telemetry, cutting failed request rate ~40% in production.</li>
+                <li>Profiled and tuned hot paths with gdb, valgrind, and perf - eliminating memory leaks identified via AddressSanitizer/ThreadSanitizer and reducing serialization overhead by 30% via STL container choices, move semantics, and cache-aware data layout.</li>
+                <li>Containerized services on Linux with CMake-driven builds, GCC/Clang toolchains, and Docker/Kubernetes - enforcing clang-tidy/cppcheck static analysis and unit tests in CI/CD to raise code quality across production releases.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">Aug 2023 - Mar 2025</div>
+            <div class="timeline-body">
+              <h3>Software Engineer (C++ / Linux Backend)</h3>
+              <p class="company">Resilience Inc | Chicago, IL</p>
+              <ul>
+                <li>Refactored legacy backend modules to modern C++17 (smart pointers, RAII, move semantics, structured bindings) on Linux - improving memory safety and stability for high-traffic API endpoints serving 500K+ monthly requests.</li>
+                <li>Designed multi-threaded request-handling pipelines using POSIX threads, condition variables, and lock-free producer/consumer queues - cutting average request latency 15% and improving throughput on contention-heavy workloads.</li>
+                <li>Built profiling and benchmarking utilities (custom timers, perf counters, valgrind callgrind integration) - identifying hot paths and memory hotspots across high-fanout endpoints and driving targeted low-level optimizations.</li>
+                <li>Hardened service reliability with timeouts, retry logic, circuit breakers, and Prometheus/Grafana telemetry - sustaining 99.95% availability and reducing production incident rate 45% through Agile delivery and code reviews.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">Apr 2018 - Aug 2023</div>
+            <div class="timeline-body">
+              <h3>Software Engineer (C++ / Systems Integration)</h3>
+              <p class="company">Tata Steel</p>
+              <ul>
+                <li>Built C++ diagnostic, integration, and IPC utilities on Linux interfacing with industrial machines and embedded edge devices - applying multi-threading, shared memory, and socket-based protocols (TCP/UDP) to achieve 99.99% uptime across 5+ business domains.</li>
+                <li>Implemented and maintained low-level Linux device-driver-style integration components for industrial hardware - debugging in production with gdb, strace, and core-dump analysis to resolve memory corruption and concurrency issues.</li>
+                <li>Led a 12-engineer team across cross-platform development (Linux + Windows + embedded targets) - owning CMake build systems, Jenkins CI/CD, and Git workflows, while mentoring junior engineers on modern C++, memory management, and low-level debugging.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects-section reveal" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Source and demos across Linux systems, market data, drivers, operating systems, pipelines, AI apps, and product surfaces.</h2>
+        </div>
+
+        <div class="project-toolbar" role="list" aria-label="Project filters">
+          <button class="filter-button is-active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="systems">Systems</button>
+          <button class="filter-button" type="button" data-filter="linux">Linux</button>
+          <button class="filter-button" type="button" data-filter="data">Data</button>
+          <button class="filter-button" type="button" data-filter="app">Apps</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-tags="systems linux data">
+            <div class="project-topline"><span>Market Data</span><span>C++17</span></div>
+            <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+            <p>Low-latency C++17 multicast feed handler using UDP/multicast sockets, high-throughput parsing, and Linux debugging discipline.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems linux">
+            <div class="project-topline"><span>Kernel</span><span>C</span></div>
+            <h3>Character Device Driver</h3>
+            <p>Linux character device driver with file operations, ioctl-style interfaces, concurrency primitives, and low-level instrumentation.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems linux">
+            <div class="project-topline"><span>Operating System</span><span>C</span></div>
+            <h3>Experimental Operating System</h3>
+            <p>Kernel-level OS components covering memory management, scheduling, IPC, system calls, and GCC/Linux debugging workflows.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems">
+            <div class="project-topline"><span>Architecture</span><span>Hardware</span></div>
+            <h3>16-Bit RISC Processor</h3>
+            <p>Computer architecture build with datapath, control logic, and instruction execution fundamentals that sharpen low-level reasoning.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="data systems">
+            <div class="project-topline"><span>Streaming</span><span>Kafka</span></div>
+            <h3>Real-time Stock Market Analysis Pipeline</h3>
+            <p>Event-driven market pipeline with message-flow, throughput, resilience, and observability patterns for high-volume data paths.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="app data">
+            <div class="project-topline"><span>Trading App</span><span>Live</span></div>
+            <h3>TradeSentinel</h3>
+            <p>Full-stack trading insights app with API-driven state and dashboard workflows over market-oriented data.</p>
+            <div class="project-links">
+              <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="app">
+            <div class="project-topline"><span>RAG App</span><span>Live</span></div>
+            <h3>AskMyStore</h3>
+            <p>Consumer AI app with retrieval, API orchestration, and production-style deployment patterns.</p>
+            <div class="project-links">
+              <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="app">
+            <div class="project-topline"><span>AI Agent</span><span>Python</span></div>
+            <h3>LangChain Chat with Search</h3>
+            <p>Streaming agent and tool-use reference project showing service orchestration and async workflow handling.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="app">
+            <div class="project-topline"><span>Social App</span><span>MERN</span></div>
+            <h3>STRANGERS</h3>
+            <p>Full-stack application with auth, posts, comments, chat, and follow graph across consumer-style workflows.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="app">
+            <div class="project-topline"><span>iOS</span><span>Swift</span></div>
+            <h3>Pitch Perfect</h3>
+            <p>Native iOS audio app demonstrating lifecycle handling, responsive UI, and multithreaded audio processing.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="data app">
+            <div class="project-topline"><span>IEEE Research</span><span>Recsys</span></div>
+            <h3>Comparative Study of Movie Recommendation Systems</h3>
+            <p>Published IEEE work comparing collaborative, content-based, and hybrid recommendation approaches with reproducible code.</p>
+            <div class="project-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section credentials-section reveal">
+        <div class="credentials-panel">
+          <div>
+            <p class="eyebrow">Publication</p>
+            <h2>IEEE Recommendation Systems Paper</h2>
+            <p>Research grounding in algorithmic comparison, reproducibility, and measured system behavior.</p>
+            <a class="inline-link" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Read paper</a>
+          </div>
+          <div>
+            <p class="eyebrow">Certificate</p>
+            <h2>Verified Credential</h2>
+            <p>A supporting professional credential shared with the portfolio materials.</p>
+            <a class="inline-link" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">View certificate</a>
+          </div>
+          <div>
+            <p class="eyebrow">Education</p>
+            <h2>Computer Science</h2>
+            <p>Illinois Institute of Technology - M.S., Computer Science</p>
+            <p>National Institute of Technology Calicut - B.Tech, Computer Science</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section reveal" id="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2>Let us build systems that stay fast when the traffic, memory, and failure modes get real.</h2>
+          <p>
+            I bring modern C++, Linux internals, production debugging, low-latency tuning, and reliability engineering to backend teams that need systems they can measure and trust.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+          <a class="button button-secondary" href="tel:+13125328223">+1-312-532-8223</a>
+          <a class="button button-secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button button-secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Designed and built for Dev Kumar - modern C++, Linux systems, production debugging, and services that earn their uptime.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
